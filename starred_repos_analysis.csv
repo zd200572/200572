@@ -1,0 +1,201 @@
+Repository Name,Repository URL,Owner,Owner Type,Description,Primary Language,Stars,Category,Research Field
+trimal,https://github.com/inab/trimal,inab,Organization,A tool for automated alignment trimming in large-scale phylogenetic analyses. Development version: 2.0,C++,263,Bioinformatics,Phylogenetics
+PHIST,https://github.com/refresh-bio/PHIST,refresh-bio,Organization,Phage-Host Interaction Search Tool,C++,32,Bioinformatics,Phage Biology
+PHPGCA,https://github.com/JunPeng-Zhong/PHPGCA,JunPeng-Zhong,User,Python package for phylogenomics analysis,Python,5,Bioinformatics,Phylogenomics
+micom,https://github.com/micom-dev/micom,micom-dev,Organization,Python package to study microbial communities using metabolic modeling.,Python,132,Bioinformatics,Microbial Ecology
+minimind-o,https://github.com/jingyaogong/minimind-o,jingyaogong,User,大模型从0训练0.1B能听能说能看的全模态Omni模型！A 0.1B Omni model trained from scratch,Python,1906,AI/ML,Multimodal AI
+gget,https://github.com/scverse/gget,scverse,Organization,🧬 gget enables efficient querying of genomic reference databases,Python,1160,Bioinformatics,Genomics Database
+wikipathways-database,https://github.com/wikipathways/wikipathways-database,wikipathways,Organization,WikiPathways Database,Shell,16,Bioinformatics,Pathway Database
+tAge,https://github.com/Gladyshev-Lab/tAge,Gladyshev-Lab,Organization,R package for transcriptomic biological age prediction from gene expression data,Jupyter Notebook,19,Bioinformatics,Gene Expression
+LightInk,https://github.com/DarkZeros/LightInk,DarkZeros,User,ESP-IDF project that build LightMyInk Binaries,C,598,Hardware,IoT/Embedded
+NodeGWAS,https://github.com/zhangyixing3/NodeGWAS,zhangyixing3,User,Genome-wide association study tool,Rust,18,Bioinformatics,GWAS
+NanoCortex,https://github.com/wanunulab/NanoCortex,wanunulab,Organization,NanoCortex is a unified agentic system for nanopore sequencing analysis,Python,4,Bioinformatics,Sequencing Analysis
+nplinker,https://github.com/NPLinker/nplinker,NPLinker,Organization,A python framework for microbial natural products data mining by integrating genomics and metabolomics data,Python,26,Bioinformatics,Natural Products
+cardputer-claude-os,https://github.com/dakshaymehta/cardputer-claude-os,dakshaymehta,User,DIY OS bundle for the M5Stack Cardputer: Claude Buddy (BLE), Push-to-Claude,Python,172,AI/ML,Claude Integration
+build-with-claude,https://github.com/moremas/build-with-claude,moremas,User,A hands-on way to see Claude Code turn ideas into reality,Python,156,AI/ML,Claude Integration
+agency-agents,https://github.com/msitarzewski/agency-agents,msitarzewski,User,A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas,Shell,114197,AI/ML,AI Agents
+mimosa2,https://github.com/borenstein-lab/mimosa2,borenstein-lab,Organization,Microbial community modeling tool,R,19,Bioinformatics,Microbial Ecology
+MicrobeAnnotator,https://github.com/cruizperez/MicrobeAnnotator,cruizperez,User,Pipeline for metabolic annotation of microbial genomes,Python,150,Bioinformatics,Genome Annotation
+metabolisHMM,https://github.com/elizabethmcd/metabolisHMM,elizabethmcd,User,Tool for constructing phylogenies and summarizing metabolic characteristics based on curated profile HMMs,Python,19,Bioinformatics,Genome Analysis
+microtrait,https://github.com/ukaraoz/microtrait,ukaraoz,User,Microbial trait analysis tool,Shell,51,Bioinformatics,Microbial Analysis
+CodeWhale,https://github.com/Hmbown/CodeWhale,Hmbown,User,Open-source, community-driven agent harness,Rust,38589,AI/ML,AI Agents
+claude-desktop-buddy-cardputer,https://github.com/y88huang/claude-desktop-buddy-cardputer,y88huang,User,Tamagotchi-style desk pet for Claude Code on the M5Stack Cardputer ADV,C++,19,AI/ML,Claude Integration
+AnnotSV,https://github.com/lgmgeo/AnnotSV,lgmgeo,User,Annotation and Ranking of Structural Variation,Tcl,300,Bioinformatics,Variant Annotation
+sra-submission-tools,https://github.com/haslamdb/sra-submission-tools,haslamdb,User,Automated workflow for submission of metadata and sequence files to NCBI short read archive,Python,1,Bioinformatics,Data Submission
+ClawGUI,https://github.com/ZJU-REAL/ClawGUI,ZJU-REAL,Organization,Build, Evaluate, and Deploy GUI Agents,Python,1285,AI/ML,AI Agents
+claude-desktop-buddy,https://github.com/anthropics/claude-desktop-buddy,anthropics,Organization,Reference and an example for the Bluetooth API for makers in Claude Cowork,C++,2283,AI/ML,Claude Integration
+claude-cardputer-buddy,https://github.com/UMEBOSHIISAN/claude-cardputer-buddy,UMEBOSHIISAN,User,Independent Cardputer-focused fork of claude-desktop-buddy,C++,6,AI/ML,Claude Integration
+plugins,https://github.com/openai/plugins,openai,Organization,OpenAI Plugins,JavaScript,3147,AI/ML,AI Plugins
+NINJA,https://github.com/bsierieb1/NINJA,bsierieb1,User,Code for the Shiny app NINJA (Nematode INdicator Joint Analysis),R,2,Bioinformatics,Nematode Analysis
+evolver,https://github.com/EvoMap/evolver,EvoMap,Organization,The GEP-powered self-evolving engine for AI agents,JavaScript,8699,AI/ML,AI Agents
+q2-kmerizer,https://github.com/bokulich-lab/q2-kmerizer,bokulich-lab,Organization,QIIME 2 plugin for generating kmers from biological sequences,Python,2,Bioinformatics,Sequence Analysis
+MemOS-Cloud-OpenClaw-Plugin,https://github.com/MemTensor/MemOS-Cloud-OpenClaw-Plugin,MemTensor,Organization,Official MemOS Cloud plugin for OpenClaw,JavaScript,366,AI/ML,AI Agents
+mano-skill,https://github.com/Mininglamp-AI/mano-skill,Mininglamp-AI,Organization,Robotics skill library,Python,41,AI/ML,Robotics
+inksight,https://github.com/datascale-ai/inksight,datascale-ai,Organization,A calm e-ink desk companion,Python,561,AI/ML,IoT/Desktop
+wecom-cli,https://github.com/WecomTeam/wecom-cli,WecomTeam,Organization,企业微信开放平台命令行工具,Rust,2301,DevTools,CLI
+fungani,https://github.com/podo-gec/fungani,podo-gec,User,A BLAST-based program for analyzing Average Nucleotide Identity,Python,7,Bioinformatics,Genomics
+DeepCellSeek,https://github.com/ZhangLab-Kiz/DeepCellSeek,ZhangLab-Kiz,Organization,Large Language Models for Single-Cell RNA-Seq Annotation,R,22,Bioinformatics,Single-cell Analysis
+bioSkills,https://github.com/GPTomics/bioSkills,GPTomics,Organization,a set of SKILLS.md for doing bioinformatics with agents like claude code,Python,919,Bioinformatics,Agent Skills
+multi-agent-intercom,https://github.com/zhangxue1985122219/multi-agent-intercom,zhangxue1985122219,User,Peer-to-peer communication for isolated agents,Python,12,AI/ML,AI Agents
+sciskill,https://github.com/sciskillhub/sciskill,sciskillhub,Organization,agent skills for science,Python,5,Bioinformatics,Agent Skills
+GAPIT,https://github.com/jiabowang/GAPIT,jiabowang,User,Genome Association Predict Integrate Tools,R,235,Bioinformatics,GWAS
+MetaCHIP,https://github.com/songweizhi/MetaCHIP,songweizhi,User,Horizontal gene transfer (HGT) identification pipeline,Python,71,Bioinformatics,Gene Transfer
+project-nomad,https://github.com/Crosstalk-Solutions/project-nomad,Crosstalk-Solutions,Organization,Project N.O.M.A.D, offline survival computer with AI,TypeScript,31109,AI/ML,Self-sufficient Systems
+omicclaw,https://github.com/omicverse/omicclaw,omicverse,Organization,omicverse agent skill,JavaScript,30,Bioinformatics,Agent Skills
+ANNEVO,https://github.com/xjtu-omics/ANNEVO,xjtu-omics,Organization,Evolutionary analysis tool,Python,137,Bioinformatics,Evolution Analysis
+EvoScientist,https://github.com/EvoScientist/EvoScientist,EvoScientist,Organization,🔬 Harness Vibe Research with Self-evolving AI Scientists,Python,3630,AI/ML,AI Scientists
+OpenClaw-Medical-Skills,https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills,FreedomIntelligence,Organization,The largest open-source medical AI skills library for OpenClaw,Python,2714,AI/ML,Medical AI
+morsecode-tmier-android,https://github.com/zd200572/morsecode-tmier-android,zd200572,User,Morse Code Time Android App,Kotlin,1,Mobile,Android
+skills,https://github.com/anthropics/skills,anthropics,Organization,Public repository for Agent Skills,Python,152232,AI/ML,Agent Skills
+Minimal_Cell_4DWCM,https://github.com/Luthey-Schulten-Lab/Minimal_Cell_4DWCM,Luthey-Schulten-Lab,Organization,Minimal cell simulation,Jupyter Notebook,63,Bioinformatics,Systems Biology
+documentation,https://github.com/antismash/documentation,antismash,Organization,The antiSMASH online documentation,HTML,1,Bioinformatics,Documentation
+easynem,https://github.com/whkygl/easynem,whkygl,User,An R package for nematode community analysis.,HTML,4,Bioinformatics,Nematode Analysis
+AncestryInference,https://github.com/gKislik/AncestryInference,gKislik,User,Analysis and Figure Generation Code for ancestry inference in dogs,R,2,Bioinformatics,Population Genetics
+picolm,https://github.com/RightNow-AI/picolm,RightNow-AI,Organization,Run a 1-billion parameter LLM on a $10 board with 256MB RAM,C,1655,AI/ML,Embedded LLM
+GeneMiner2,https://github.com/sculab/GeneMiner2,sculab,Organization,GeneMiner2 is an enhanced version of Easy353 and GeneMiner,Visual Basic .NET,17,Bioinformatics,Gene Mining
+PhageBoost,https://github.com/ku-cbd/PhageBoost,ku-cbd,Organization,Rapid discovery of novel prophages using machine learning,Jupyter Notebook,39,Bioinformatics,Phage Discovery
+HarmonyOS-Haps,https://github.com/Zitann/HarmonyOS-Haps,Zitann,User,鸿蒙Next Hap安装包合集,Python,2541,Mobile,HarmonyOS
+bacphlip,https://github.com/adamhockenberry/bacphlip,adamhockenberry,User,A python library for predicting phage lifestyle,Roff,41,Bioinformatics,Phage Biology
+ADAMIXTURE,https://github.com/AI-sandbox/ADAMIXTURE,AI-sandbox,Organization,Fast population clustering,Python,27,Bioinformatics,Population Genetics
+MAPLE,https://github.com/NicolaDM/MAPLE,NicolaDM,User,MAPLE - approximate approach for maximum likelihood phylogenetics,Python,64,Bioinformatics,Phylogenetics
+claude-code-notifier,https://github.com/yike-gunshi/claude-code-notifier,yike-gunshi,User,macOS desktop notifications for Claude Code,Python,12,AI/ML,Claude Integration
+MiroFish,https://github.com/666ghj/MiroFish,666ghj,User,A Simple and Universal Swarm Intelligence Engine,Python,66714,AI/ML,AI Swarm
+dorado,https://github.com/nanoporetech/dorado,nanoporetech,Organization,Oxford Nanopore's Basecaller,C++,843,Bioinformatics,Sequencing
+qmd,https://github.com/tobi/qmd,tobi,User,mini cli search engine for your docs,TypeScript,26726,DevTools,Search Engine
+MARBLE,https://github.com/PRISM-DGU/MARBLE,PRISM-DGU,Organization,Multi-Agent Reasoning for Bioinformatics Learning,Python,4,Bioinformatics,Agent Skills
+cirrocumulus,https://github.com/lilab-bcb/cirrocumulus,lilab-bcb,Organization,Bring your single-cell data to life,JavaScript,98,Bioinformatics,Single-cell Analysis
+SwashbucklerDiary,https://github.com/Yu-Core/SwashbucklerDiary,Yu-Core,User,开源跨平台本地日记app,C#,1546,Personal App,Diary
+openclaw,https://github.com/openclaw/openclaw,openclaw,Organization,Your own personal AI assistant. Any OS. Any Platform.,TypeScript,379262,AI/ML,AI Assistant
+amr,https://github.com/ncbi/amr,ncbi,Organization,AMRFinderPlus - Identify AMR genes,C++,371,Bioinformatics,Antimicrobial Resistance
+gan,https://github.com/telatin/gan,telatin,User,📜 the Great Automatic Nomenclator,Python,41,Bioinformatics,Taxonomy
+bakta,https://github.com/oschwengers/bakta,oschwengers,User,Rapid & standardized annotation of bacterial genomes,Python,653,Bioinformatics,Genome Annotation
+bioinformagus,https://github.com/microsoft/bioinformagus,microsoft,Organization,Microsoft bioinformatics tools,Jupyter Notebook,46,Bioinformatics,Tools
+CroCoDeEL,https://github.com/metagenopolis/CroCoDeEL,metagenopolis,Organization,Tool that detects cross-sample contamination in metagenomic data,Python,29,Bioinformatics,Metagenomics
+RagTag,https://github.com/malonge/RagTag,malonge,User,Tools for fast and flexible genome assembly scaffolding,Python,567,Bioinformatics,Genome Assembly
+bioinfo-for-dummies,https://github.com/h4rvey-g/bioinfo-for-dummies,h4rvey-g,User,《学个毛生信》源代码,TeX,16,Education,Bioinformatics Tutorial
+coworker,https://github.com/accomplish-ai/coworker,accomplish-ai,Organization,Coworker is the open source Al coworker that lives on your desktop,TypeScript,10860,AI/ML,AI Assistant
+open-cowork,https://github.com/Lucifer1H/open-cowork,Lucifer1H,User,Bring Claude-Cowork's autonomous file operation capabilities,JavaScript,156,AI/ML,AI Assistant
+opencowork,https://github.com/Safphere/opencowork,Safphere,User,open cowork - 你的数字同事,TypeScript,331,AI/ML,AI Assistant
+openharmony-docker,https://github.com/sanchuanhehe/openharmony-docker,sanchuanhehe,User,OpenHarmony Docker configuration,Dockerfile,2,DevTools,Docker
+ohos-gcc,https://github.com/sanchuanhehe/ohos-gcc,sanchuanhehe,User,OpenHarmony GCC toolchain,Shell,10,DevTools,Compiler
+geoLLM,https://github.com/BioinfoXP/geoLLM,BioinfoXP,Organization,Utilizes LLMs to screen Gene Expression Omnibus metadata,R,5,Bioinformatics,Gene Expression
+life-sciences,https://github.com/anthropics/life-sciences,anthropics,Organization,Repo for the Claude Code Marketplace - Life Sciences Launch,Python,463,AI/ML,Agent Skills
+eigent,https://github.com/eigent-ai/eigent,eigent-ai,Organization,Eigent: The Open Source Cowork Desktop,TypeScript,14316,AI/ML,AI Assistant
+youtu-tip,https://github.com/TencentCloudADP/youtu-tip,TencentCloudADP,Organization,Youtu-Tip: Tap for Intelligence, Keep on Device.,Python,591,AI/ML,Edge AI
+MGCplotter,https://github.com/moshi4/MGCplotter,moshi4,User,Microbial Genome Circular plotting tool,Python,39,Bioinformatics,Visualization
+AmpliCopyrighter,https://github.com/fangly/AmpliCopyrighter,fangly,User,CopyRighter - Copy number analysis,Perl,5,Bioinformatics,Copy Number Analysis
+phager,https://github.com/ku-cbd/phager,ku-cbd,Organization,Phage analysis tool,Python,13,Bioinformatics,Phage Biology
+metagear-pipeline,https://github.com/schirmer-lab/metagear-pipeline,schirmer-lab,Organization,MetaGEAR: Metagenomic Exploration and Research,Nextflow,5,Bioinformatics,Metagenomics
+rig,https://github.com/r-lib/rig,r-lib,Organization,The R Installation Manager,Rust,946,DevTools,R Tools
+iTAK,https://github.com/kentnf/iTAK,kentnf,User,Transcription factor identification and analysis,Python,49,Bioinformatics,Transcription Factors
+RuView,https://github.com/ruvnet/RuView,ruvnet,User,π RuView turns WiFi signals into spatial intelligence,Rust,74425,AI/ML,Sensor AI
+MONET,https://github.com/JW-Yan/MONET,JW-Yan,User,Metabolic Network Tool,R,6,Bioinformatics,Systems Biology
+Holomics,https://github.com/MolinLab/Holomics,MolinLab,Organization,Holomics analysis tool,HTML,9,Bioinformatics,Omics Analysis
+FAME,https://github.com/sriramlab/FAME,sriramlab,Organization,FAst Marginal Epistasis test,C++,14,Bioinformatics,Epistasis Analysis
+bigslice,https://github.com/medema-group/bigslice,medema-group,Organization,A tool for the analysis of Biosynthetic Gene Clusters data,Python,101,Bioinformatics,Biosynthetic Clusters
+awesome-ai-for-science,https://github.com/ai-boost/awesome-ai-for-science,ai-boost,Organization,A curated list of awesome AI tools for science,null,1659,AI/ML,Resource List
+scientific-agent-skills,https://github.com/K-Dense-AI/scientific-agent-skills,K-Dense-AI,Organization,Turn any AI agent into an AI Scientist - 140 ready-to-use skills,Python,28566,AI/ML,Agent Skills
+CASSIA,https://github.com/ElliotXie/CASSIA,ElliotXie,User,CASSIA: A Multi-Agent LLM-Based Single-Cell Cell Type Annotation Framework,Python,96,AI/ML,Bioinformatics
+BayesPrism,https://github.com/Danko-Lab/BayesPrism,Danko-Lab,Organization,A Fully Bayesian Inference of Tumor Microenvironment,HTML,239,Bioinformatics,Tumor Analysis
+pctax,https://github.com/Asa12138/pctax,Asa12138,User,Professional Comprehensive Omics Data Analysis,R,32,Bioinformatics,Omics Analysis
+DeepCOI,https://github.com/DMnBI/DeepCOI,DMnBI,Organization,DeepCOI: LLM-Driven Framework for Taxonomic Assignment,Python,5,Bioinformatics,Taxonomy
+single-cell-best-practices,https://github.com/theislab/single-cell-best-practices,theislab,Organization,Single-cell analysis best practices,null,1212,Bioinformatics,Single-cell Analysis
+OpCore-Simplify,https://github.com/lzhoang2801/OpCore-Simplify,lzhoang2801,User,A tool designed to simplify the creation of OpenCore EFI,null,6731,System Tools,OpenCore
+linkET,https://github.com/Hy4m/linkET,Hy4m,User,Everything is Linkable - visualization tool,null,223,Visualization,Data Visualization
+qoder-rules,https://github.com/lvzhaobo/qoder-rules,lvzhaobo,User,Code quality analysis rules,null,506,DevTools,Code Quality
+agentic-coding-durability-evalset,https://github.com/QoderAI/agentic-coding-durability-evalset,QoderAI,Organization,Evaluation set for agentic coding,null,15,AI/ML,Evaluation
+parallax,https://github.com/GradientHQ/parallax,GradientHQ,Organization,Parallax distributed model serving framework,null,1314,AI/ML,Model Serving
+AutoSTAT,https://github.com/Jiaye-s-Group/AutoSTAT,Jiaye-s-Group,Organization,AutoSTAT agent framework for data analysis,null,103,AI/ML,Data Analysis
+BASTA,https://github.com/timkahlke/BASTA,timkahlke,User,Basic Sequence Taxonomy Annotator,null,44,Bioinformatics,Taxonomy
+CoverM,https://github.com/wwood/CoverM,wwood,User,Read alignment statistics for metagenomics,null,399,Bioinformatics,Metagenomics
+BiG-SCAPE,https://github.com/medema-group/BiG-SCAPE,medema-group,Organization,Similarity networks of biosynthetic gene clusters,null,172,Bioinformatics,Biosynthetic Clusters
+OpenAIglasses_for_Navigation,https://github.com/AI-FanGe/OpenAIglasses_for_Navigation,AI-FanGe,User,a open framework for blind navigation based on esp32,null,1301,AI/ML,Accessibility
+DeepAnalyze,https://github.com/ruc-datalab/DeepAnalyze,ruc-datalab,Organization,DeepAnalyze agentic LLM for autonomous data science,null,4245,AI/ML,Data Science
+scHICA,https://github.com/HeShuai/scHICA,HeShuai,User,Human immune cell profiling single-cell analysis,null,5,Bioinformatics,Immunology
+MetaHiC_pipeline,https://github.com/mmarbout/MetaHiC_pipeline,mmarbout,User,Metagenomic Hi-C pipeline,null,3,Bioinformatics,Metagenomics
+LorBin,https://github.com/LorMeBioAI/LorBin,LorMeBioAI,User,Long read binning tool,null,20,Bioinformatics,Metagenomics
+metaTOR,https://github.com/koszullab/metaTOR,koszullab,Organization,Metagenomic binning based on Hi-C data,null,29,Bioinformatics,Metagenomics
+CNPS.cycle,https://github.com/yuezhengfu/CNPS.cycle,yuezhengfu,User,Element cycle analysis using metagenomic data,null,45,Bioinformatics,Biogeochemistry
+table2itol,https://github.com/mgoeker/table2itol,mgoeker,User,Generating iToL annotations from spreadsheet,null,109,Bioinformatics,Visualization
+KOCMI,https://github.com/ZhangXinyan2023/KOCMI,ZhangXinyan2023,User,knockoff conditional mutual information method,null,12,Bioinformatics,Causality Analysis
+LeRobot-Anything-U-Arm,https://github.com/MINT-SJTU/LeRobot-Anything-U-Arm,MINT-SJTU,User,U-Arm: Lerobot Cross-Embodiment Teleoperation,null,270,Robotics,Teleoperation
+minitax,https://github.com/Balays/minitax,Balays,User,Taxonomic assignment of long metagenomic reads,null,5,Bioinformatics,Taxonomy
+metage2metabo,https://github.com/AuReMe/metage2metabo,AuReMe,Organization,From annotated genomes to metabolic screening,null,74,Bioinformatics,Metabolic Analysis
+FragGeneScanRs,https://github.com/unipept/FragGeneScanRs,unipept,Organization,Rust implementation of FragGeneScan,null,31,Bioinformatics,Gene Prediction
+emapper2gbk,https://github.com/AuReMe/emapper2gbk,AuReMe,Organization,Convert GFF, fastas, annotation table into Genbank,null,17,Bioinformatics,Format Conversion
+DeepScientist,https://github.com/ResearAI/DeepScientist,ResearAI,User,Now, Stronger AI Pushes Frontiers,null,3075,AI/ML,AI Scientists
+ToolUniverse,https://github.com/mims-harvard/ToolUniverse,mims-harvard,Organization,Democratizing AI scientists with ToolUniverse,null,1466,AI/ML,AI Scientists
+Phylogenomics,https://github.com/xtmtd/Phylogenomics,xtmtd,User,Phylogenomic analysis,null,17,Bioinformatics,Phylogenomics
+pplacer,https://github.com/matsen/pplacer,matsen,User,Phylogenetic placement and downstream analysis,null,95,Bioinformatics,Phylogenetics
+Tome,https://github.com/EngqvistLab/Tome,EngqvistLab,Organization,ML model for optimal growth temperature prediction,null,66,Bioinformatics,Enzyme Engineering
+GraphMB,https://github.com/MicrobialDarkMatter/GraphMB,MicrobialDarkMatter,Organization,Graph-based metagenomic binning,null,36,Bioinformatics,Metagenomics
+ropebwt2,https://github.com/lh3/ropebwt2,lh3,User,Incremental construction of FM-index for DNA,null,72,Bioinformatics,Indexing
+ropebwt3,https://github.com/lh3/ropebwt3,lh3,User,BWT construction and search,null,128,Bioinformatics,Indexing
+kallisto,https://github.com/pachterlab/kallisto,pachterlab,Organization,Near-optimal RNA-Seq quantification,null,766,Bioinformatics,RNA-seq
+Easycontrol_For_Car,https://github.com/eiyooooo/Easycontrol_For_Car,eiyooooo,User,易控车机版 - Android car control,null,488,Mobile,Car Control
+METABOLIC,https://github.com/AnantharamanLab/METABOLIC,AnantharamanLab,Organization,A scalable metabolic and biogeochemical profiler,null,228,Bioinformatics,Metabolic Analysis
+HMMs,https://github.com/SongCanChen11/HMMs,SongCanChen11,User,Hidden Markov Models implementation,null,3,Education,Statistics
+systema,https://github.com/mlbio-epfl/systema,mlbio-epfl,Organization,Systems biology analysis tool,null,66,Bioinformatics,Systems Biology
+AMRplusplus,https://github.com/Microbial-Ecology-Group/AMRplusplus,Microbial-Ecology-Group,Organization,AMR++ bioinformatic pipeline,null,53,Bioinformatics,Antimicrobial Resistance
+Pseudomonas_aeruginosa_resistance,https://github.com/cuiyinguniverse/Pseudomonas_aeruginosa_resistance,cuiyinguniverse,User,Pseudomonas aeruginosa antibiotic resistance analysis,null,1,Bioinformatics,Bacterial Resistance
+Klebsiella_pneumoniae_drug_mutations_discovery,https://github.com/gmboowa/Klebsiella_pneumoniae_drug_mutations_discovery,gmboowa,User,Bacterial genomic analysis for drug mutations,null,4,Bioinformatics,Genomics
+pointfinder,https://github.com/guthrielab/pointfinder,guthrielab,Organization,Point mutation finder for antibiotic resistance,null,2,Bioinformatics,Variant Detection
+Metalign,https://github.com/nlapier2/Metalign,nlapier2,User,Alignment-based metagenomic profiling,null,32,Bioinformatics,Metagenomics
+awesome-ui-agents,https://github.com/opendilab/awesome-ui-agents,opendilab,Organization,A curated list of awesome UI agents,null,302,AI/ML,Resource List
+DAPC,https://github.com/laurabenestan/DAPC,laurabenestan,User,Discriminant Analysis in Principal Components,null,5,Bioinformatics,Statistical Analysis
+vscode,https://github.com/ohosvscode/vscode,ohosvscode,Organization,Visual Studio Code for OpenHarmony,null,29,DevTools,IDE
+wf-16s,https://github.com/epi2me-labs/wf-16s,epi2me-labs,Organization,16S rRNA analysis workflow,null,49,Bioinformatics,16S Analysis
+Shepherd,https://github.com/Nik-Tavakolian/Shepherd,Nik-Tavakolian,User,Accurate clustering for correcting DNA barcode errors,null,11,Bioinformatics,DNA Barcoding
+SPASIBA,https://github.com/gilles-guillot/SPASIBA,gilles-guillot,User,Continuous spatial assignment from genomics data,null,7,Bioinformatics,Spatial Genomics
+surpi,https://github.com/chiulab/surpi,chiulab,Organization,SURPI - Sequence-based identification tool,null,86,Bioinformatics,Pathogen Detection
+PrimeGen,https://github.com/melobio/PrimeGen,melobio,User,Primer design and generation,null,23,Bioinformatics,Primer Design
+SpatialAgent,https://github.com/Genentech/SpatialAgent,Genentech,Organization,An AI agent for spatial biology,null,188,AI/ML,Spatial Analysis
+OriGene,https://github.com/GENTEL-lab/OriGene,GENTEL-lab,Organization,OriGene: Self-Evolving Virtual Disease Biologist,null,216,AI/ML,AI Scientists
+AuraGenome,https://github.com/iamzchi/AuraGenome,iamzchi,User,Genome analysis tool,null,11,Bioinformatics,Genomics
+mb-pipeline,https://github.com/LAD-LAB/mb-pipeline,LAD-LAB,Organization,Metabarcoding analysis pipeline,null,3,Bioinformatics,Metabarcoding
+qwen-code,https://github.com/QwenLM/qwen-code,QwenLM,Organization,An open-source AI coding agent,null,25320,AI/ML,Coding Agent
+Bio-Copilot,https://github.com/lyyang01/Bio-Copilot,lyyang01,User,Bioinformatics AI copilot,null,11,AI/ML,Bioinformatics AI
+claude-code,https://github.com/anthropics/claude-code,anthropics,Organization,Claude Code - agentic coding tool in terminal,null,133085,AI/ML,Coding Agent
+MedAgentGym,https://github.com/wshi83/MedAgentGym,wshi83,User,[ICLR'26] MedAgentGYM - Training LLM Agents for Medical Reasoning,null,116,AI/ML,Medical AI
+LongBowDB,https://github.com/JMencius/LongBowDB,JMencius,User,Database of predicted basecaller configurations,null,3,Bioinformatics,Sequencing
+o-lib,https://github.com/shiyi-0x7f/o-lib,shiyi-0x7f,User,O-lib free and open-source software,null,2959,DevTools,Utilities
+trae-agent,https://github.com/bytedance/trae-agent,bytedance,Organization,Trae Agent - LLM-based general purpose agent,null,11676,AI/ML,Coding Agent
+pharokka,https://github.com/gbouras13/pharokka,gbouras13,User,fast phage annotation program,null,213,Bioinformatics,Phage Annotation
+args_oap,https://github.com/xinehc/args_oap,xinehc,User,ARGs-OAP: Online Analysis Pipeline for Antibiotic Resistance,null,72,Bioinformatics,Antimicrobial Resistance
+arg_ranker,https://github.com/caozhichongchong/arg_ranker,caozhichongchong,User,ARG ranker tool,null,37,Bioinformatics,Antimicrobial Resistance
+CompleteBin,https://github.com/zoubohao/CompleteBin,zoubohao,User,The binning tool with dynamic contrastive learning,null,23,Bioinformatics,Metagenomics
+ERNIE,https://github.com/PaddlePaddle/ERNIE,PaddlePaddle,Organization,ERNIE 4.5 industrial-grade development toolkit,null,7718,AI/ML,LLM Framework
+CleanSeqU,https://github.com/BITsmyoon/CleanSeqU,BITsmyoon,User,CleanSeqU: Contaminant Removal for Low-Biomass 16S,null,2,Bioinformatics,Quality Control
+ConQuR,https://github.com/wdl2459/ConQuR,wdl2459,User,Batch effects removal for microbiome data,null,34,Bioinformatics,Batch Effect Correction
+SABR,https://github.com/variant-bio/SABR,variant-bio,Organization,South African Blood Regulatory Resource,null,3,Bioinformatics,Blood Research
+pgBoost,https://github.com/elizabethdorans/pgBoost,elizabethdorans,User,Phylogenetic analysis tool,null,20,Bioinformatics,Phylogenetics
+MINGLE,https://github.com/BioX-NKU/MINGLE,BioX-NKU,User,Mutual information-based automatic cell type annotation,null,5,Bioinformatics,Cell Type Annotation
+just-agents,https://github.com/longevity-genie/just-agents,longevity-genie,Organization,LLM agents done right framework,null,80,AI/ML,Agent Framework
+Biomni,https://github.com/snap-stanford/Biomni,snap-stanford,Organization,Biomni: a general-purpose biomedical AI agent,null,3221,AI/ML,Biomedical AI
+BioReason,https://github.com/bowang-lab/BioReason,bowang-lab,Organization,BioReason: Multimodal Biological Reasoning in DNA-LLM,null,395,AI/ML,DNA AI
+mkCOInr,https://github.com/meglecz/mkCOInr,meglecz,User,Make a non-redundant COI database,null,20,Bioinformatics,DNA Barcoding
+COINr,https://github.com/bluefoxr/COINr,bluefoxr,User,Composite Indicator tool,null,31,Bioinformatics,Indicators
+reference_database_creator,https://github.com/gjeunen/reference_database_creator,gjeunen,User,Creating reference databases for amplicon sequencing,null,51,Bioinformatics,Reference Databases
+gbdraw,https://github.com/satoshikawato/gbdraw,satoshikawato,User,A genome diagram generator,null,131,Bioinformatics,Visualization
+GetOrganelle,https://github.com/Kinggerm/GetOrganelle,Kinggerm,User,Organelle Genome Assembly Toolkit,null,383,Bioinformatics,Genome Assembly
+biothings-mcp,https://github.com/longevity-genie/biothings-mcp,longevity-genie,Organization,MCP server for biothings,null,32,Bioinformatics,MCP
+MCycDB,https://github.com/qichao1984/MCycDB,qichao1984,User,Metabolic cycle database,null,16,Bioinformatics,Metabolic Database
+PrimerMiner,https://github.com/VascoElbrecht/PrimerMiner,VascoElbrecht,User,R based batch sequence downloader and primer developer,null,36,Bioinformatics,Primer Design
+obsidian-releases,https://github.com/obsidianmd/obsidian-releases,obsidianmd,Organization,Community plugins list and releases,null,18849,DevTools,Note-taking
+primerTree,https://github.com/MVesuviusC/primerTree,MVesuviusC,User,PrimerTree: Assessing primer specificity,null,53,Bioinformatics,Primer Design
+LSCHWCP_2023,https://github.com/pachterlab/LSCHWCP_2023,pachterlab,Organization,Identification of viral RdRPs in scRNA-seq,null,14,Bioinformatics,Viral Detection
+rush,https://github.com/shenwei356/rush,shenwei356,User,Cross-platform command-line tool for parallel execution,null,1110,DevTools,CLI
+codex,https://github.com/openai/codex,openai,Organization,Lightweight coding agent in terminal,null,91819,AI/ML,Coding Agent
+CompBioAgent,https://github.com/interactivereport/CompBioAgent,interactivereport,User,CompBioAgent: LLM-powered agent for scRNA-seq,null,16,AI/ML,Bioinformatics AI
+IAN,https://github.com/NIH-NEI/IAN,NIH-NEI,Organization,IAN: Intelligent System for Omics Data Analysis,null,10,AI/ML,Bioinformatics AI
+bio-agents-mcp,https://github.com/dogeplusplus/bio-agents-mcp,dogeplusplus,User,MCP servers for Protein Data Bank and life science,null,12,Bioinformatics,MCP
+awesome-mcp-servers,https://github.com/punkpeye/awesome-mcp-servers,punkpeye,User,A collection of MCP servers,null,89379,AI/ML,Resource List
+rsahmi,https://github.com/Yunuuuu/rsahmi,Yunuuuu,User,Single-cell Analysis of Host-Microbiome Interactions,null,11,Bioinformatics,Microbiome
+Landing-pad-model,https://github.com/Zhao-Group/Landing-pad-model,Zhao-Group,Organization,Landing pad model for genetic engineering,null,1,Bioinformatics,Genetic Engineering
+OpenManus,https://github.com/FoundationAgents/OpenManus,FoundationAgents,Organization,OpenManus - Manus-like open GUI Agent,null,56586,AI/ML,GUI Agent
+cappuccino,https://github.com/GML-FMGroup/cappuccino,GML-FMGroup,Organization,Cappuccino GUI Agent based on desktop screen,null,45,AI/ML,GUI Agent
+lat,https://github.com/lat-opensource/lat,lat-opensource,Organization,LoongArch Architecture Translator,null,229,DevTools,Translator
+ampir,https://github.com/Legana/ampir,Legana,User,antimicrobial peptide prediction in R,null,35,Bioinformatics,AMP Prediction
+COPIES,https://github.com/Zhao-Group/COPIES,Zhao-Group,Organization,COPIES genetic engineering tool,null,5,Bioinformatics,Genetic Engineering
+Unicycler,https://github.com/rrwick/Unicycler,rrwick,User,hybrid assembly pipeline for bacterial genomes,null,643,Bioinformatics,Genome Assembly
+WUB,https://github.com/strowger01/WUB,strowger01,User,Windows Update Blocker (toggler),null,1,System Tools,Windows Utilities
